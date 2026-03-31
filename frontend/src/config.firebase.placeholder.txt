@@ -1,0 +1,6 @@
+Firebase authentication is no longer required.
+This project now uses backend JWT authentication with username/password.
+
+Default seeded login:
+name: Akash
+password: 123

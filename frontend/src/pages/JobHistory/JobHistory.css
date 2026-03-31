@@ -1,0 +1,26 @@
+.job-history-note {
+  color: var(--text-secondary);
+}
+
+.upload-history-panel {
+  margin-bottom: 16px;
+}
+
+.upload-history-panel h3 {
+  margin: 0 0 10px;
+}
+
+.upload-history-list {
+  margin: 0;
+  padding-left: 18px;
+  color: var(--text-secondary);
+}
+
+.upload-history-list li {
+  margin: 6px 0;
+}
+
+.history-error {
+  color: var(--error);
+  margin-bottom: 12px;
+}

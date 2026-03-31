@@ -1,0 +1,72 @@
+.simulation-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(280px, 1fr);
+  gap: 16px;
+}
+
+.simulation-main {
+  display: grid;
+  gap: 16px;
+}
+
+.simulation-side h3 {
+  margin: 0 0 10px;
+}
+
+.sim-metric-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--divider);
+  color: var(--text-secondary);
+}
+
+.sim-metric-row strong {
+  color: var(--text-primary);
+}
+
+.sim-indicators {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.sim-indicators div {
+  background: #171b22;
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.sim-indicators p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 0.82rem;
+}
+
+.sim-indicators strong {
+  display: block;
+  margin-top: 6px;
+}
+
+.sim-console {
+  border: 1px solid var(--border-color);
+  background: #141820;
+  border-radius: 10px;
+  padding: 10px;
+  min-height: 160px;
+}
+
+.sim-console p {
+  margin: 0 0 8px;
+  color: var(--text-secondary);
+  font-family: "Roboto", monospace;
+  font-size: 0.82rem;
+}
+
+@media (max-width: 1080px) {
+  .simulation-layout {
+    grid-template-columns: 1fr;
+  }
+}

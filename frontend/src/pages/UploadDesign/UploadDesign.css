@@ -1,0 +1,16 @@
+.upload-result {
+  margin-top: 16px;
+}
+
+.upload-result h3 {
+  margin: 0 0 10px;
+}
+
+.upload-result p {
+  margin: 6px 0;
+  color: var(--text-secondary);
+}
+
+.upload-error {
+  color: var(--error);
+}

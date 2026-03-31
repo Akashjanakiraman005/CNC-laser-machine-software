@@ -1,0 +1,31 @@
+.charts-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.charts-grid .panel {
+  min-height: 320px;
+}
+
+.charts-grid h3 {
+  margin: 0 0 10px;
+}
+
+.charts-full {
+  grid-column: 1 / -1;
+}
+
+.charts-empty {
+  color: var(--text-secondary);
+}
+
+@media (max-width: 960px) {
+  .charts-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .charts-full {
+    grid-column: auto;
+  }
+}

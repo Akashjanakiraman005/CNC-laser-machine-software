@@ -1,0 +1,40 @@
+.gcode-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+}
+
+.gcode-toolbar label {
+  color: var(--text-secondary);
+}
+
+.gcode-toolbar select {
+  flex: 1;
+  min-width: 220px;
+  max-width: 520px;
+}
+
+.gcode-note {
+  color: var(--text-secondary);
+  margin: 8px 0;
+}
+
+.gcode-error {
+  color: var(--error);
+  margin: 8px 0;
+}
+
+.gcode-block {
+  margin: 0;
+  white-space: pre-wrap;
+  font-family: "Roboto Mono", "Consolas", monospace;
+  color: #e5e7eb;
+  background: #141820;
+  padding: 16px;
+  border-radius: 10px;
+  border: 1px solid var(--border-color);
+  max-height: 60vh;
+  overflow: auto;
+}

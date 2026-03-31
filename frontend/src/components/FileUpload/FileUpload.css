@@ -1,0 +1,17 @@
+.file-upload {
+  display: grid;
+  gap: 14px;
+}
+
+.file-upload label {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.file-upload input {
+  background: #141820;
+}
+
+.file-upload button {
+  width: fit-content;
+}

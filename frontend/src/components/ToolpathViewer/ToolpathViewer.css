@@ -1,0 +1,11 @@
+.toolpath-viewer h3 {
+  margin: 0 0 12px;
+}
+
+.toolpath-viewer canvas {
+  width: 100%;
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  background: #12161d;
+  min-height: 360px;
+}

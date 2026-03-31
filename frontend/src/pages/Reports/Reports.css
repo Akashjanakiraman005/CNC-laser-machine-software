@@ -1,0 +1,39 @@
+.reports-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.reports-form select {
+  flex: 1;
+  min-width: 220px;
+}
+
+.reports-error {
+  color: var(--error);
+  margin: 0;
+}
+
+.reports-empty {
+  color: var(--text-secondary);
+}
+
+.reports-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.reports-table th,
+.reports-table td {
+  padding: 10px;
+  border-bottom: 1px solid var(--divider);
+  text-align: left;
+  white-space: nowrap;
+}
+
+.reports-table th {
+  color: var(--text-secondary);
+  font-size: 0.82rem;
+  text-transform: uppercase;
+}

@@ -1,0 +1,9 @@
+.control-panel h3 {
+  margin: 0 0 12px;
+}
+
+.control-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}

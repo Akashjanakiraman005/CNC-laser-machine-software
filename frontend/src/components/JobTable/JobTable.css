@@ -1,0 +1,40 @@
+.job-table {
+  overflow: auto;
+}
+
+.job-table-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.job-table-head h3 {
+  margin: 0;
+}
+
+.job-table-count {
+  color: var(--text-secondary);
+  font-size: 0.82rem;
+}
+
+.job-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.job-table th,
+.job-table td {
+  border-bottom: 1px solid var(--divider);
+  padding: 12px 10px;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.job-table th {
+  color: var(--text-secondary);
+  font-weight: 600;
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}

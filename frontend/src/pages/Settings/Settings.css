@@ -1,0 +1,19 @@
+.settings-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.settings-grid h3 {
+  margin-top: 0;
+}
+
+.settings-grid p {
+  color: var(--text-secondary);
+}
+
+@media (max-width: 960px) {
+  .settings-grid {
+    grid-template-columns: 1fr;
+  }
+}

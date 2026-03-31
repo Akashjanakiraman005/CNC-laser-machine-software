@@ -1,0 +1,33 @@
+.dashboard-card {
+  padding: 18px;
+}
+
+.dashboard-card p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.dashboard-card h3 {
+  margin: 8px 0 4px;
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.dashboard-card small {
+  color: var(--text-secondary);
+}
+
+.dashboard-card.success h3 {
+  color: var(--success);
+}
+
+.dashboard-card.warning h3 {
+  color: var(--warning);
+}
+
+.dashboard-card.error h3 {
+  color: var(--error);
+}
